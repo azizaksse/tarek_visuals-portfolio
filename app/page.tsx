@@ -212,7 +212,7 @@ export default function Home() {
               <div className="text-gray-400 text-xs sm:text-sm">Happy Clients</div>
             </div>
             <div className="glass-effect rounded-lg p-4 sm:p-5 min-w-[140px] sm:min-w-[180px] border border-gold/20">
-              <div className="text-2xl sm:text-3xl font-bold text-gold mb-1">10+</div>
+              <div className="text-2xl sm:text-3xl font-bold text-gold mb-1">3+</div>
               <div className="text-gray-400 text-xs sm:text-sm">Years Experience</div>
             </div>
             <div className="glass-effect rounded-lg p-4 sm:p-5 min-w-[140px] sm:min-w-[180px] border border-gold/20">

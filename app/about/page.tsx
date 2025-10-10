@@ -81,7 +81,7 @@ export default function AboutPage() {
               className="text-center p-6 rounded-lg bg-gradient-to-b from-gold/10 to-dark-lighter border border-gold/20"
             >
               <Camera className="w-6 h-6 sm:w-8 sm:h-8 text-gold mx-auto mb-2 sm:mb-3" />
-              <div className="text-xl sm:text-2xl font-bold text-white mb-1">10+</div>
+              <div className="text-xl sm:text-2xl font-bold text-white mb-1">3+</div>
               <div className="text-xs sm:text-sm text-gray-400">Years Experience</div>
             </motion.div>
 
