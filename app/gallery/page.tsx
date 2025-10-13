@@ -209,8 +209,8 @@ const categoryFilters = [
 export default function GalleryPage() {
   const [selectedCategory, setSelectedCategory] = useState('All')
   const [selectedPersonId, setSelectedPersonId] = useState<string | null>(null)
-  const [lightGalleryInstance, setLightGalleryInstance] = useState<any>(null)
   const galleryRef = useRef<HTMLDivElement>(null)
+  const lightGalleryInstanceRef = useRef<any>(null)
 
   const filteredImages = useMemo(() => {
     let images = galleryImages
@@ -227,55 +227,47 @@ export default function GalleryPage() {
   }, [selectedCategory, selectedPersonId])
 
   useEffect(() => {
-    if (typeof window !== 'undefined' && galleryRef.current && !lightGalleryInstance) {
-      import('lightgallery').then((lgModule) => {
-        import('lightgallery/plugins/zoom').then((lgZoom) => {
-          const lg = lgModule.default
-          const instance = lg(galleryRef.current!, {
-            speed: 300,
-            plugins: [lgZoom.default],
-            mode: 'lg-fade',
-            download: false,
-            dynamic: true,
-            dynamicEl: filteredImages.map(img => ({
-              src: img.src,
-              thumb: img.thumb,
-              subHtml: `<h4>${img.alt}</h4><p>${img.category}</p>`,
-            })),
-          })
-          setLightGalleryInstance(instance)
-        })
-      })
+    if (typeof window === 'undefined' || !galleryRef.current) {
+      return undefined
     }
 
-    if (lightGalleryInstance) {
-      lightGalleryInstance.destroy()
-      import('lightgallery').then((lgModule) => {
-        import('lightgallery/plugins/zoom').then((lgZoom) => {
-          const lg = lgModule.default
-          const instance = lg(galleryRef.current!, {
-            speed: 300,
-            plugins: [lgZoom.default],
-            mode: 'lg-fade',
-            download: false,
-            dynamic: true,
-            dynamicEl: filteredImages.map(img => ({
-              src: img.src,
-              thumb: img.thumb,
-              subHtml: `<h4>${img.alt}</h4><p>${img.category}</p>`,
-            })),
-          })
-          setLightGalleryInstance(instance)
-        })
+    let isCancelled = false
+
+    const loadLightGallery = async () => {
+      const [{ default: lightGallery }, { default: zoomPlugin }] = await Promise.all([
+        import('lightgallery'),
+        import('lightgallery/plugins/zoom'),
+      ])
+
+      if (isCancelled) {
+        return
+      }
+
+      lightGalleryInstanceRef.current?.destroy(true)
+
+      const instance = lightGallery(galleryRef.current!, {
+        speed: 300,
+        plugins: [zoomPlugin],
+        mode: 'lg-fade',
+        download: false,
+        dynamic: true,
+        dynamicEl: filteredImages.map((img) => ({
+          src: img.src,
+          thumb: img.thumb,
+          subHtml: `<h4>${img.alt}</h4><p>${img.category}</p>`,
+        })),
       })
+
+      lightGalleryInstanceRef.current = instance
     }
+
+    loadLightGallery()
 
     return () => {
-      if (lightGalleryInstance) {
-        lightGalleryInstance.destroy()
-      }
+      isCancelled = true
+      lightGalleryInstanceRef.current?.destroy(true)
+      lightGalleryInstanceRef.current = null
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [filteredImages])
 
   return (
@@ -428,7 +420,7 @@ export default function GalleryPage() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.3, delay: index * 0.03 }}
                   className="group relative overflow-hidden rounded-lg border border-white/10 hover:border-gold transition-all duration-300 cursor-pointer"
-                  onClick={() => lightGalleryInstance?.openGallery(index)}
+                  onClick={() => lightGalleryInstanceRef.current?.openGallery(index)}
                   style={{ aspectRatio: `${image.width}/${image.height}` }}
                 >
                   <Image
