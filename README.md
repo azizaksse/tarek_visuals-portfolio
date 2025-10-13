@@ -128,6 +128,10 @@ npm run build
 npm run start
 ```
 
+### Pushing your changes to GitHub
+
+The sandbox used for this project cannot reach GitHub directly. When you are ready to publish your work, pull the repository to your local machine and follow the step-by-step guide in [`docs/PUSHING_TO_GITHUB.md`](docs/PUSHING_TO_GITHUB.md) to configure your remote, authenticate, and push the branch.
+
 ## 📝 To-Do
 
 - [ ] Add blog section
