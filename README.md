@@ -27,6 +27,11 @@ A stunning dark mode photography portfolio built with Next.js 14, featuring clea
 
 ## 📦 Installation
 
+Before you start, make sure you have the following installed:
+
+- **Node.js 18.17+** (LTS recommended)
+- **npm 9+** (ships with the latest Node installers)
+
 1. Install dependencies:
 
 ```bash
@@ -39,7 +44,19 @@ npm install
 npm run dev
 ```
 
-3. Open [http://localhost:3000](http://localhost:3000) in your browser
+3. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+If you prefer `pnpm` or `yarn`, install dependencies with your preferred package manager and update the commands accordingly.
+
+## 🧑‍💻 Local development workflow
+
+1. **Copy environment variables (optional):**
+   - This project does not require any secrets by default, but if you add services (analytics, form handlers, etc.) create a `.env.local` file based on `.env.example` (if available) and restart the dev server after editing it.
+2. **Launch the dev server:** `npm run dev`
+3. **Lint while you work (optional but recommended):** `npm run lint`
+4. **Stop the dev server:** Press `Ctrl + C` in the terminal when you're finished.
+
+Hot reloading is enabled by default—any file you edit under `app/` or `components/` will trigger an automatic refresh in the browser.
 
 ## 🎯 Project Structure
 
@@ -110,6 +127,10 @@ To integrate email functionality:
 npm run build
 npm run start
 ```
+
+### Pushing your changes to GitHub
+
+The sandbox used for this project cannot reach GitHub directly. When you are ready to publish your work, pull the repository to your local machine and follow the step-by-step guide in [`docs/PUSHING_TO_GITHUB.md`](docs/PUSHING_TO_GITHUB.md) to configure your remote, authenticate, and push the branch. The guide now also explains how to export a patch from the sandbox so you can transfer the latest commits before pushing from your own machine.
 
 ## 📝 To-Do
 
