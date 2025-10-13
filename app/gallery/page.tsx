@@ -14,54 +14,217 @@ interface GalleryImage {
   category: string
   width: number
   height: number
+  featuredPersonId?: string
 }
 
 const galleryImages: GalleryImage[] = [
-  { id: 1, src: '/photo1 (2).jpg', thumb: '/photo1 (2).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 2, src: '/photo1 (3).jpg', thumb: '/photo1 (3).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 667, height: 1000 },
-  { id: 3, src: '/photo1 (4).jpg', thumb: '/photo1 (4).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 4, src: '/photo1 (5).jpg', thumb: '/photo1 (5).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 5, src: '/photo1 (6).jpg', thumb: '/photo1 (6).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 6, src: '/photo1 (7).jpg', thumb: '/photo1 (7).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 7, src: '/photo1 (8).jpg', thumb: '/photo1 (8).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 667, height: 1000 },
-  { id: 8, src: '/photo1 (9).jpg', thumb: '/photo1 (9).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 9, src: '/photo1 (10).jpg', thumb: '/photo1 (10).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 10, src: '/photo1 (12).jpg', thumb: '/photo1 (12).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 11, src: '/photo1 (13).jpg', thumb: '/photo1 (13).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 12, src: '/photo1 (14).jpg', thumb: '/photo1 (14).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 13, src: '/photo1 (15).jpg', thumb: '/photo1 (15).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 14, src: '/photo1 (17).jpg', thumb: '/photo1 (17).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 15, src: '/photo1 (18).jpg', thumb: '/photo1 (18).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 16, src: '/photo1 (19).jpg', thumb: '/photo1 (19).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 667, height: 1000 },
-  { id: 17, src: '/photo1 (20).jpg', thumb: '/photo1 (20).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 18, src: '/photo1 (21).jpg', thumb: '/photo1 (21).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 19, src: '/photo1 (22).jpg', thumb: '/photo1 (22).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 667, height: 1000 },
-  { id: 20, src: '/photo1 (23).jpg', thumb: '/photo1 (23).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 21, src: '/photo1 (24).jpg', thumb: '/photo1 (24).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 22, src: '/photo1 (25).jpg', thumb: '/photo1 (25).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 667, height: 1000 },
-  { id: 23, src: '/photo1 (26).jpg', thumb: '/photo1 (26).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 24, src: '/photo1 (27).jpg', thumb: '/photo1 (27).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 25, src: '/photo1 (28).jpg', thumb: '/photo1 (28).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 26, src: '/photo1 (29).jpg', thumb: '/photo1 (29).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 27, src: '/photo1 (30).jpg', thumb: '/photo1 (30).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 667, height: 1000 },
-  { id: 28, src: '/photo1 (31).jpg', thumb: '/photo1 (31).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 29, src: '/photo1 (32).jpg', thumb: '/photo1 (32).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 1000, height: 667 },
-  { id: 30, src: '/photo1 (33).jpg', thumb: '/photo1 (33).jpg', alt: 'Photography by tarek_visuals', category: 'All', width: 667, height: 1000 },
+  {
+    id: 1,
+    src: '/photo1 (2).jpg',
+    thumb: '/photo1 (2).jpg',
+    alt: 'Backstage portrait of Amel Zen by tarek_visuals',
+    category: 'Famous',
+    width: 1000,
+    height: 667,
+    featuredPersonId: 'amel-zen',
+  },
+  {
+    id: 2,
+    src: '/photo1 (3).jpg',
+    thumb: '/photo1 (3).jpg',
+    alt: 'Amel Zen smiling during a studio session photographed by tarek_visuals',
+    category: 'Famous',
+    width: 667,
+    height: 1000,
+    featuredPersonId: 'amel-zen',
+  },
+  {
+    id: 3,
+    src: '/photo1 (4).jpg',
+    thumb: '/photo1 (4).jpg',
+    alt: 'Concert lighting on Amel Zen captured by tarek_visuals',
+    category: 'Famous',
+    width: 1000,
+    height: 667,
+    featuredPersonId: 'amel-zen',
+  },
+  {
+    id: 4,
+    src: '/photo1 (5).jpg',
+    thumb: '/photo1 (5).jpg',
+    alt: 'Cheb Khaled captured on stage by tarek_visuals',
+    category: 'Famous',
+    width: 1000,
+    height: 667,
+    featuredPersonId: 'cheb-khaled',
+  },
+  {
+    id: 5,
+    src: '/photo1 (6).jpg',
+    thumb: '/photo1 (6).jpg',
+    alt: 'Cheb Khaled performing under spotlight photographed by tarek_visuals',
+    category: 'Famous',
+    width: 1000,
+    height: 667,
+    featuredPersonId: 'cheb-khaled',
+  },
+  {
+    id: 6,
+    src: '/photo1 (7).jpg',
+    thumb: '/photo1 (7).jpg',
+    alt: 'Cheb Khaled portrait with dramatic lighting by tarek_visuals',
+    category: 'Famous',
+    width: 1000,
+    height: 667,
+    featuredPersonId: 'cheb-khaled',
+  },
+  {
+    id: 7,
+    src: '/photo1 (8).jpg',
+    thumb: '/photo1 (8).jpg',
+    alt: 'Soolking live performance documented by tarek_visuals',
+    category: 'Famous',
+    width: 667,
+    height: 1000,
+    featuredPersonId: 'soolking',
+  },
+  {
+    id: 8,
+    src: '/photo1 (9).jpg',
+    thumb: '/photo1 (9).jpg',
+    alt: 'Energetic Soolking crowd moment captured by tarek_visuals',
+    category: 'Famous',
+    width: 1000,
+    height: 667,
+    featuredPersonId: 'soolking',
+  },
+  {
+    id: 9,
+    src: '/photo1 (10).jpg',
+    thumb: '/photo1 (10).jpg',
+    alt: 'Soolking close-up portrait by tarek_visuals',
+    category: 'Famous',
+    width: 1000,
+    height: 667,
+    featuredPersonId: 'soolking',
+  },
+  {
+    id: 10,
+    src: '/photo1 (12).jpg',
+    thumb: '/photo1 (12).jpg',
+    alt: 'Amira Rachedi editorial portrait by tarek_visuals',
+    category: 'Famous',
+    width: 1000,
+    height: 667,
+    featuredPersonId: 'amira-rachedi',
+  },
+  {
+    id: 11,
+    src: '/photo1 (13).jpg',
+    thumb: '/photo1 (13).jpg',
+    alt: 'Amira Rachedi golden hour look photographed by tarek_visuals',
+    category: 'Famous',
+    width: 1000,
+    height: 667,
+    featuredPersonId: 'amira-rachedi',
+  },
+  {
+    id: 12,
+    src: '/photo1 (14).jpg',
+    thumb: '/photo1 (14).jpg',
+    alt: 'Amira Rachedi close portrait captured by tarek_visuals',
+    category: 'Famous',
+    width: 1000,
+    height: 667,
+    featuredPersonId: 'amira-rachedi',
+  },
+  { id: 13, src: '/photo1 (15).jpg', thumb: '/photo1 (15).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 1000, height: 667 },
+  { id: 14, src: '/photo1 (17).jpg', thumb: '/photo1 (17).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 1000, height: 667 },
+  { id: 15, src: '/photo1 (18).jpg', thumb: '/photo1 (18).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 1000, height: 667 },
+  { id: 16, src: '/photo1 (19).jpg', thumb: '/photo1 (19).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 667, height: 1000 },
+  { id: 17, src: '/photo1 (20).jpg', thumb: '/photo1 (20).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 1000, height: 667 },
+  { id: 18, src: '/photo1 (21).jpg', thumb: '/photo1 (21).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 1000, height: 667 },
+  { id: 19, src: '/photo1 (22).jpg', thumb: '/photo1 (22).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 667, height: 1000 },
+  { id: 20, src: '/photo1 (23).jpg', thumb: '/photo1 (23).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 1000, height: 667 },
+  { id: 21, src: '/photo1 (24).jpg', thumb: '/photo1 (24).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 1000, height: 667 },
+  { id: 22, src: '/photo1 (25).jpg', thumb: '/photo1 (25).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 667, height: 1000 },
+  { id: 23, src: '/photo1 (26).jpg', thumb: '/photo1 (26).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 1000, height: 667 },
+  { id: 24, src: '/photo1 (27).jpg', thumb: '/photo1 (27).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 1000, height: 667 },
+  { id: 25, src: '/photo1 (28).jpg', thumb: '/photo1 (28).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 1000, height: 667 },
+  { id: 26, src: '/photo1 (29).jpg', thumb: '/photo1 (29).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 1000, height: 667 },
+  { id: 27, src: '/photo1 (30).jpg', thumb: '/photo1 (30).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 667, height: 1000 },
+  { id: 28, src: '/photo1 (31).jpg', thumb: '/photo1 (31).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 1000, height: 667 },
+  { id: 29, src: '/photo1 (32).jpg', thumb: '/photo1 (32).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 1000, height: 667 },
+  { id: 30, src: '/photo1 (33).jpg', thumb: '/photo1 (33).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 667, height: 1000 },
+  { id: 31, src: '/photo1 (34).jpg', thumb: '/photo1 (34).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 667, height: 1000 },
+  { id: 32, src: '/photo1 (35).jpg', thumb: '/photo1 (35).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 667, height: 1000 },
+  { id: 33, src: '/photo1 (36).jpg', thumb: '/photo1 (36).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 667, height: 1000 },
+  { id: 34, src: '/photo1 (37).jpg', thumb: '/photo1 (37).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 667, height: 1000 },
+  { id: 35, src: '/photo1 (38).jpg', thumb: '/photo1 (38).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 667, height: 1000 },
+  { id: 36, src: '/photo1 (39).jpg', thumb: '/photo1 (39).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 667, height: 1000 },
+  { id: 37, src: '/photo1 (40).jpg', thumb: '/photo1 (40).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 667, height: 1000 },
+  { id: 38, src: '/photo1 (41).jpg', thumb: '/photo1 (41).jpg', alt: 'Photography by tarek_visuals', category: 'Portfolio', width: 667, height: 1000 },
 ]
 
-const categories = ['All']
+const famousPeople = [
+  {
+    id: 'amel-zen',
+    name: 'Amel Zen',
+    role: 'Singer',
+    avatar: '/photo1 (3).jpg',
+  },
+  {
+    id: 'cheb-khaled',
+    name: 'Cheb Khaled',
+    role: 'Raï Icon',
+    avatar: '/photo1 (6).jpg',
+  },
+  {
+    id: 'soolking',
+    name: 'Soolking',
+    role: 'Performer',
+    avatar: '/photo1 (9).jpg',
+  },
+  {
+    id: 'amira-rachedi',
+    name: 'Amira Rachedi',
+    role: 'TV Personality',
+    avatar: '/photo1 (13).jpg',
+  },
+]
+
+const categoryFilters = [
+  {
+    id: 'All',
+    label: 'All',
+    count: galleryImages.length,
+  },
+  {
+    id: 'Famous',
+    label: 'Famous Person',
+    count: galleryImages.filter((img) => img.category === 'Famous').length,
+  },
+]
 
 export default function GalleryPage() {
   const [selectedCategory, setSelectedCategory] = useState('All')
+  const [selectedPersonId, setSelectedPersonId] = useState<string | null>(null)
   const [lightGalleryInstance, setLightGalleryInstance] = useState<any>(null)
   const galleryRef = useRef<HTMLDivElement>(null)
 
   const filteredImages = useMemo(() => {
-    if (selectedCategory === 'All') {
-      return galleryImages
+    let images = galleryImages
+
+    if (selectedCategory !== 'All') {
+      images = images.filter((img) => img.category === selectedCategory)
     }
-    return galleryImages.filter((img) => img.category === selectedCategory)
-  }, [selectedCategory])
+
+    if (selectedPersonId) {
+      images = images.filter((img) => img.featuredPersonId === selectedPersonId)
+    }
+
+    return images
+  }, [selectedCategory, selectedPersonId])
 
   useEffect(() => {
     if (typeof window !== 'undefined' && galleryRef.current && !lightGalleryInstance) {
@@ -157,29 +320,90 @@ export default function GalleryPage() {
       {/* Filter Section */}
       <div className="sticky top-16 sm:top-20 lg:top-0 z-30 bg-dark-lighter/95 backdrop-blur-md border-b border-gold/20 py-3 sm:py-4 px-4 sm:px-6 lg:px-12">
         <div className="max-w-7xl mx-auto">
-          <div className="flex flex-wrap items-center gap-3">
-            <div className="flex items-center gap-2 text-white text-xs sm:text-sm">
-              <Filter className="w-3 h-3 sm:w-4 sm:h-4 text-gold" />
-              <span className="font-medium text-gold">Filter:</span>
+          <div className="flex flex-col gap-4">
+            <div className="flex flex-wrap items-center gap-3">
+              <div className="flex items-center gap-2 text-white text-xs sm:text-sm">
+                <Filter className="w-3 h-3 sm:w-4 sm:h-4 text-gold" />
+                <span className="font-medium text-gold">Filter:</span>
+              </div>
+
+              <div className="flex flex-wrap gap-2">
+                {categoryFilters.map((category) => {
+                  const isActive = selectedCategory === category.id
+
+                  return (
+                    <button
+                      key={category.id}
+                      onClick={() => {
+                        setSelectedCategory(category.id)
+                        if (category.id !== 'Famous') {
+                          setSelectedPersonId(null)
+                        }
+                      }}
+                      className={`px-3 sm:px-4 py-1 sm:py-1.5 text-xs sm:text-sm rounded-full font-medium transition-all duration-300 active:scale-95 ${
+                        isActive
+                          ? 'bg-gold text-white shadow-lg shadow-gold/30'
+                          : 'bg-white/5 text-white hover:bg-gold/10 hover:text-gold'
+                      }`}
+                    >
+                      {category.label}
+                      <span className="ml-1 text-xs opacity-70">
+                        ({category.count})
+                      </span>
+                    </button>
+                  )
+                })}
+              </div>
             </div>
-            
-            <div className="flex flex-wrap gap-2">
-              {categories.map((category) => (
-                <button
-                  key={category}
-                  onClick={() => setSelectedCategory(category)}
-                  className={`px-3 sm:px-4 py-1 sm:py-1.5 text-xs sm:text-sm rounded-full font-medium transition-all duration-300 active:scale-95 ${
-                    selectedCategory === category
-                      ? 'bg-gold text-white shadow-lg shadow-gold/30'
-                      : 'bg-white/5 text-white hover:bg-gold/10 hover:text-gold'
-                  }`}
-                >
-                  {category}
-                  <span className="ml-1 text-xs opacity-70">
-                    ({galleryImages.length})
-                  </span>
-                </button>
-              ))}
+
+            <div>
+              <div className="flex items-center justify-between text-xs uppercase tracking-wider text-gray-500">
+                <span>Famous Person</span>
+                <span className="text-gray-600">Tap a story</span>
+              </div>
+              <div className="mt-3 flex gap-4 overflow-x-auto pb-2">
+                {famousPeople.map((person) => {
+                  const isActive = selectedPersonId === person.id
+
+                  return (
+                    <button
+                      key={person.id}
+                      onClick={() => {
+                        setSelectedCategory('Famous')
+                        setSelectedPersonId((current) => (current === person.id ? null : person.id))
+                      }}
+                      className="group flex flex-col items-center gap-2 min-w-[72px]"
+                      type="button"
+                    >
+                      <div
+                        className={`p-[2px] rounded-full transition-all duration-300 ${
+                          isActive
+                            ? 'bg-gradient-to-tr from-gold via-white to-gold shadow-lg shadow-gold/40'
+                            : 'bg-gradient-to-tr from-gold/40 via-gold/10 to-transparent group-hover:from-gold/60 group-hover:via-gold/20'
+                        }`}
+                      >
+                        <div className="relative h-16 w-16 sm:h-20 sm:w-20 rounded-full overflow-hidden bg-dark-lighter">
+                          <Image
+                            src={person.avatar}
+                            alt={`${person.name} highlighted by tarek_visuals`}
+                            fill
+                            sizes="80px"
+                            className="object-cover"
+                          />
+                        </div>
+                      </div>
+                      <div className="text-center">
+                        <p className="text-xs sm:text-sm font-semibold text-white leading-tight">
+                          {person.name}
+                        </p>
+                        <p className="text-[10px] text-gray-400 uppercase tracking-wide">
+                          {person.role}
+                        </p>
+                      </div>
+                    </button>
+                  )
+                })}
+              </div>
             </div>
           </div>
         </div>
