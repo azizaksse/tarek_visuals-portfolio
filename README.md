@@ -130,7 +130,7 @@ npm run start
 
 ### Pushing your changes to GitHub
 
-The sandbox used for this project cannot reach GitHub directly. When you are ready to publish your work, pull the repository to your local machine and follow the step-by-step guide in [`docs/PUSHING_TO_GITHUB.md`](docs/PUSHING_TO_GITHUB.md) to configure your remote, authenticate, and push the branch.
+The sandbox used for this project cannot reach GitHub directly. When you are ready to publish your work, pull the repository to your local machine and follow the step-by-step guide in [`docs/PUSHING_TO_GITHUB.md`](docs/PUSHING_TO_GITHUB.md) to configure your remote, authenticate, and push the branch. The guide now also explains how to export a patch from the sandbox so you can transfer the latest commits before pushing from your own machine.
 
 ## 📝 To-Do
 
